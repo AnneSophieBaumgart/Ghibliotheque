@@ -5,7 +5,8 @@ console.log(movies);
 const app = express();
 
 app.get("/", (req, res) => {
-    res.render("home");
+    const selectedMovies = movies.slice(0, 3);
+    res.render("home", { selectedMovies });
 });
 
 const port = 3000;
