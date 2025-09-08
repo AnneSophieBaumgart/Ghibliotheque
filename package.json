@@ -1,0 +1,26 @@
+{
+    "name": "sb02e01_ghibliotheque-annesophiebaumgart",
+    "version": "1.0.0",
+    "description": "Le studio Ghibli a produit des films d'animation extraordinaires, mais nous n'avons pas encore de site pour les mettre en valeur !",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "node index.js",
+        "dev": "node --watch index.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/O-clock-Dundee/SB02E01_Ghibliotheque-AnneSophieBaumgart.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/O-clock-Dundee/SB02E01_Ghibliotheque-AnneSophieBaumgart/issues"
+    },
+    "homepage": "https://github.com/O-clock-Dundee/SB02E01_Ghibliotheque-AnneSophieBaumgart#readme",
+    "dependencies": {
+        "express": "^5.1.0"
+    }
+}
