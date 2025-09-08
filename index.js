@@ -20,7 +20,7 @@ app.get("/movies/:id", (req, res) => {
     if (movie) {
         res.render("movie", { movie });
     } else {
-        res.status(404).send("Film non trouvé");
+        res.status(404).render("404");
     }
 });
 
