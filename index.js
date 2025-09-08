@@ -14,6 +14,16 @@ app.get("/movies", (req, res) => {
     res.render("movies", { allMovies });
 });
 
+app.get("/movies/:id", (req, res) => {
+    const movieId = parseInt(req.params.id, 10);
+    const movie = movies.find((m) => m.id === movieId);
+    if (movie) {
+        res.render("movie", { movie });
+    } else {
+        res.status(404).send("Film non trouvé");
+    }
+});
+
 const port = 3000;
 app.listen(port, () => {
     console.log(
