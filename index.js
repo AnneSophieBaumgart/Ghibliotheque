@@ -9,6 +9,11 @@ app.get("/", (req, res) => {
     res.render("home", { selectedMovies });
 });
 
+app.get("/movies", (req, res) => {
+    const allMovies = movies;
+    res.render("movies", { allMovies });
+});
+
 const port = 3000;
 app.listen(port, () => {
     console.log(
