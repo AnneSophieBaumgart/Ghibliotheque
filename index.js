@@ -1,4 +1,6 @@
 import express from "express";
+import movies from "./data/movies.js";
+console.log(movies);
 
 const app = express();
 
