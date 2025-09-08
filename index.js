@@ -3,7 +3,7 @@ import express from "express";
 const app = express();
 
 app.get("/", (req, res) => {
-    res.send("Home");
+    res.render("home");
 });
 
 const port = 3000;
@@ -14,3 +14,6 @@ app.listen(port, () => {
 });
 
 app.use(express.static("public"));
+
+app.set("view engine", "ejs");
+app.set("views", "./views");
